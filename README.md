@@ -1,5 +1,4 @@
-# can-we-trust-the-explanation
-# Can We Trust the Explanation? 🔍
+# Can We Trust the Explanation? 
 
 ### Evaluating the Reliability of Explainable AI Methods
 
